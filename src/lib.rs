@@ -6,9 +6,9 @@
 //! ms-io never needs to know about SCIEX.
 //!
 //! It is deliberately NOT published to crates.io (`publish = false`): it carries a private git
-//! dependency on `sciexwiff`, which is on legal hold. Because rustims itself is never published,
-//! that private dep is legal here. When `sciexwiff` clears, this either publishes as its own crate
-//! or folds back into `ms-io` as a feature.
+//! dependency on `sciexwiff`, which was on legal hold. Because rustims itself is never published,
+//! that private dep was legal here. `sciexwiff` has since been cleared by legal, so this can now
+//! publish as its own crate or fold back into `ms-io` as a feature (not done yet).
 
 use std::io;
 use std::path::Path;
